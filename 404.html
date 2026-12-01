@@ -10,14 +10,14 @@
     />
     <meta name="referrer" content="no-referrer" />
     <meta name="robots" content="noindex, nofollow" />
-    <meta name="theme-color" content="#0B0B0C" />
+    <meta name="theme-color" content="#000000" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
     <meta name="apple-mobile-web-app-title" content="GF" />
     <meta name="format-detection" content="telephone=no" />
-    <link rel="apple-touch-icon" href="/icono-180.png" />
-    <link rel="icon" href="/icono-180.png" />
+    <link rel="apple-touch-icon" href="/portada-180.png" />
+    <link rel="icon" href="/portada-180.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <title>Guillem Fitness</title>
     <style id="expo-reset">
@@ -25,7 +25,7 @@
       body {
         height: 100%;
         margin: 0;
-        background: #0b0b0c;
+        background: #000;
         overscroll-behavior: none;
         -webkit-text-size-adjust: 100%;
         -webkit-tap-highlight-color: transparent;
@@ -38,16 +38,20 @@
       body {
         overflow: hidden;
       }
+      /* --alto lo pone arranque.js: en las apps de inicio del iPhone el alto que da Safari deja una franja negra abajo. */
       #root {
         display: flex;
         position: fixed;
-        inset: 0;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: var(--alto, 100%);
       }
     </style>
   </head>
   <body>
     <noscript>Activa JavaScript para usar la app.</noscript>
     <div id="root"></div>
-  <script src="/expo/static/js/web/__expo-metro-runtime-97703ae02682710149335928b974f18d.js" defer></script><script src="/expo/static/js/web/__common-329bf84a80bbb5855708c711b6ee5b28.js" defer></script><script src="/expo/static/js/web/entry-dab862b2f5343ecc0dc5a5f9ddc518ff.js" defer></script>
+  <script src="/expo/static/js/web/__expo-metro-runtime-97703ae02682710149335928b974f18d.js" defer></script><script src="/expo/static/js/web/__common-9a4d7bfc7ef0645323f208b511697cad.js" defer></script><script src="/expo/static/js/web/entry-8152be4dd3955ccf7b619993f21fb80e.js" defer></script>
 <script src="/arranque.js" defer></script></body>
 </html>
